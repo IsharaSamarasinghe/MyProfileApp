@@ -1,0 +1,7 @@
+{
+  "name": "MyProfileApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

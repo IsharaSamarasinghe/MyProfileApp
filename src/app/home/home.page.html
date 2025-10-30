@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>My Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-header>
+      <div class="center-avatar">
+        <ion-avatar>
+          <img src="https://i.pravatar.cc/150?img=12" />
+        </ion-avatar>
+      </div>
+      <ion-card-title class="ion-text-center">Ishara Samarasinghe</ion-card-title>
+      <ion-card-subtitle class="ion-text-center">Web & Mobile Developer</ion-card-subtitle>
+    </ion-card-header>
+  </ion-card>
+
+  <ion-list>
+    <ion-item>
+      <ion-icon slot="start" name="mail-outline"></ion-icon>
+      <ion-label>Email: ishara@example.com</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="call-outline"></ion-icon>
+      <ion-label>Phone: +94 77 123 4567</ion-label>
+    </ion-item>
+
+    <ion-item>
+      <ion-icon slot="start" name="location-outline"></ion-icon>
+      <ion-label>Location: Colombo, Sri Lanka</ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-button expand="block" color="secondary" (click)="goToAbout()">
+    View More
+    <ion-icon slot="end" name="arrow-forward-circle-outline"></ion-icon>
+  </ion-button>
+
+</ion-content>
